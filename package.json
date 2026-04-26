@@ -1,8 +1,8 @@
 {
   "name": "sdev255-final-backend",
   "version": "1.0.0",
+  "description": "Backend API for SDEV 255 Final Project",
   "main": "server.js",
-  "type": "module",
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
